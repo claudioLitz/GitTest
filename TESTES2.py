@@ -1,3 +1,3 @@
-def Hello():
+'''def Hello():
     print("Hello World")
-Hello()
+Hello()'''
